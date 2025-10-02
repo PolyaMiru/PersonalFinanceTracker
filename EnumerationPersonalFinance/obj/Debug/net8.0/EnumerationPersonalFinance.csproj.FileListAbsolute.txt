@@ -1,0 +1,17 @@
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.AssemblyInfoInputs.cache
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.AssemblyInfo.cs
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.csproj.CoreCompileInputs.cache
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\EnumerationPersonalFinance.exe
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\EnumerationPersonalFinance.deps.json
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\EnumerationPersonalFinance.runtimeconfig.json
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\EnumerationPersonalFinance.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\EnumerationPersonalFinance.pdb
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\refint\EnumerationPersonalFinance.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.pdb
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.genruntimeconfig.cache
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\ref\EnumerationPersonalFinance.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\System.Data.SQLite.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\EnumerationPersonalFinance.csproj.AssemblyReference.cache
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\Enumerat.5C917C52.Up2Date

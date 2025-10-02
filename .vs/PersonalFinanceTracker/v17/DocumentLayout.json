@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|c:\\users\\\u043F\u043E\u043B\u0438\u043D\u0430\\desktop\\enumerationpersonalfinance\\enumerationpersonalfinance\\jsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|solutionrelative:enumerationpersonalfinance\\jsonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|c:\\users\\\u043F\u043E\u043B\u0438\u043D\u0430\\desktop\\enumerationpersonalfinance\\enumerationpersonalfinance\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|solutionrelative:enumerationpersonalfinance\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|c:\\users\\\u043F\u043E\u043B\u0438\u043D\u0430\\desktop\\enumerationpersonalfinance\\enumerationpersonalfinance\\purse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|solutionrelative:enumerationpersonalfinance\\purse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|c:\\users\\\u043F\u043E\u043B\u0438\u043D\u0430\\desktop\\enumerationpersonalfinance\\enumerationpersonalfinance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|solutionrelative:enumerationpersonalfinance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|c:\\users\\\u043F\u043E\u043B\u0438\u043D\u0430\\desktop\\enumerationpersonalfinance\\enumerationpersonalfinance\\grouptransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|solutionrelative:enumerationpersonalfinance\\grouptransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|c:\\users\\\u043F\u043E\u043B\u0438\u043D\u0430\\desktop\\enumerationpersonalfinance\\enumerationpersonalfinance\\financereportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|solutionrelative:enumerationpersonalfinance\\financereportgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|c:\\users\\\u043F\u043E\u043B\u0438\u043D\u0430\\desktop\\enumerationpersonalfinance\\enumerationpersonalfinance\\financedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5B98536-8B89-4333-9553-04E3F1A3AD8B}|EnumerationPersonalFinance\\PersonalFinanceTracker.csproj|solutionrelative:enumerationpersonalfinance\\financedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\Transaction.cs",
+              "RelativeDocumentMoniker": "EnumerationPersonalFinance\\Transaction.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\Transaction.cs",
+              "RelativeToolTip": "EnumerationPersonalFinance\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:15:25.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Purse.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\Purse.cs",
+              "RelativeDocumentMoniker": "EnumerationPersonalFinance\\Purse.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\Purse.cs",
+              "RelativeToolTip": "EnumerationPersonalFinance\\Purse.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:14:02.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\Program.cs",
+              "RelativeDocumentMoniker": "EnumerationPersonalFinance\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\Program.cs",
+              "RelativeToolTip": "EnumerationPersonalFinance\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:14:01.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JsonService.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\JsonService.cs",
+              "RelativeDocumentMoniker": "EnumerationPersonalFinance\\JsonService.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\JsonService.cs",
+              "RelativeToolTip": "EnumerationPersonalFinance\\JsonService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:13:59.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GroupTransactions.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\GroupTransactions.cs",
+              "RelativeDocumentMoniker": "EnumerationPersonalFinance\\GroupTransactions.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\GroupTransactions.cs",
+              "RelativeToolTip": "EnumerationPersonalFinance\\GroupTransactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:13:58.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FinanceReportGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\FinanceReportGenerator.cs",
+              "RelativeDocumentMoniker": "EnumerationPersonalFinance\\FinanceReportGenerator.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\FinanceReportGenerator.cs",
+              "RelativeToolTip": "EnumerationPersonalFinance\\FinanceReportGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:13:57.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FinanceData.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\FinanceData.cs",
+              "RelativeDocumentMoniker": "EnumerationPersonalFinance\\FinanceData.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u0438\u043D\u0430\\Desktop\\EnumerationPersonalFinance\\EnumerationPersonalFinance\\FinanceData.cs",
+              "RelativeToolTip": "EnumerationPersonalFinance\\FinanceData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T20:13:56.337Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

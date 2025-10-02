@@ -1,0 +1,168 @@
+{
+  "purses": [
+    {
+      "id": 1,
+      "name": "Основной кошелек",
+      "currency": "USD",
+      "openingBalance": 1000
+    },
+    {
+      "id": 2,
+      "name": "Запасной кошелек", 
+      "currency": "EUR",
+      "openingBalance": 500
+    },
+    {
+      "id": 3,
+      "name": "Сберегательный кошелек",
+      "currency": "USD",
+      "openingBalance": 2000
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "purseId": 1,
+      "date": "2024-01-15",
+      "amount": 1500,
+      "type": "income",
+      "description": "Зарплата"
+    },
+    {
+      "id": 2,
+      "purseId": 1,
+      "date": "2024-01-20",
+      "amount": 200,
+      "type": "expense", 
+      "description": "Продукты"
+    },
+    {
+      "id": 3,
+      "purseId": 1,
+      "date": "2024-02-05",
+      "amount": 100,
+      "type": "expense",
+      "description": "Транспорт"
+    },
+    {
+      "id": 4,
+      "purseId": 1,
+      "date": "2024-02-15",
+      "amount": 1800,
+      "type": "income",
+      "description": "Аванс"
+    },
+    {
+      "id": 5,
+      "purseId": 1,
+      "date": "2024-03-10",
+      "amount": 350,
+      "type": "expense",
+      "description": "Одежда"
+    },
+    {
+      "id": 6,
+      "purseId": 1,
+      "date": "2024-03-25",
+      "amount": 500,
+      "type": "income",
+      "description": "Премия"
+    },
+    {
+      "id": 7,
+      "purseId": 2,
+      "date": "2024-01-10",
+      "amount": 300,
+      "type": "income",
+      "description": "Фриланс"
+    },
+    {
+      "id": 8,
+      "purseId": 2,
+      "date": "2024-01-22",
+      "amount": 80,
+      "type": "expense",
+      "description": "Кафе"
+    },
+    {
+      "id": 9,
+      "purseId": 2,
+      "date": "2024-02-08",
+      "amount": 150,
+      "type": "expense",
+      "description": "Книги"
+    },
+    {
+      "id": 10,
+      "purseId": 2,
+      "date": "2024-02-28",
+      "amount": 400,
+      "type": "income",
+      "description": "Перевод"
+    },
+    {
+      "id": 11,
+      "purseId": 2,
+      "date": "2024-03-15",
+      "amount": 120,
+      "type": "expense",
+      "description": "Развлечения"
+    },
+    {
+      "id": 12,
+      "purseId": 2,
+      "date": "2024-03-30",
+      "amount": 250,
+      "type": "income",
+      "description": "Возврат долга"
+    },
+    {
+      "id": 13,
+      "purseId": 3,
+      "date": "2024-01-05",
+      "amount": 1000,
+      "type": "income",
+      "description": "Инвестиции"
+    },
+    {
+      "id": 14,
+      "purseId": 3,
+      "date": "2024-01-18",
+      "amount": 300,
+      "type": "expense",
+      "description": "Курсы"
+    },
+    {
+      "id": 15,
+      "purseId": 3,
+      "date": "2024-02-12",
+      "amount": 700,
+      "type": "income",
+      "description": "Дивиденды"
+    },
+    {
+      "id": 16,
+      "purseId": 3,
+      "date": "2024-02-25",
+      "amount": 200,
+      "type": "expense",
+      "description": "Подписки"
+    },
+    {
+      "id": 17,
+      "purseId": 3,
+      "date": "2024-03-08",
+      "amount": 600,
+      "type": "income",
+      "description": "Проценты"
+    },
+    {
+      "id": 18,
+      "purseId": 3,
+      "date": "2024-03-20",
+      "amount": 450,
+      "type": "expense",
+      "description": "Техника"
+    }
+  ]
+}

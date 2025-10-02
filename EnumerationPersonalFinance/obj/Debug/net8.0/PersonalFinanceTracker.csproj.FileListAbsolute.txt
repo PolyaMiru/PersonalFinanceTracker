@@ -1,0 +1,14 @@
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\PersonalFinanceTracker.exe
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\PersonalFinanceTracker.deps.json
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\PersonalFinanceTracker.runtimeconfig.json
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\PersonalFinanceTracker.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\bin\Debug\net8.0\PersonalFinanceTracker.pdb
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\PersonalFinanceTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\PersonalFinanceTracker.AssemblyInfoInputs.cache
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\PersonalFinanceTracker.AssemblyInfo.cs
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\PersonalFinanceTracker.csproj.CoreCompileInputs.cache
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\PersonalFinanceTracker.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\refint\PersonalFinanceTracker.dll
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\PersonalFinanceTracker.pdb
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\PersonalFinanceTracker.genruntimeconfig.cache
+C:\Users\Полина\Desktop\EnumerationPersonalFinance\EnumerationPersonalFinance\obj\Debug\net8.0\ref\PersonalFinanceTracker.dll
